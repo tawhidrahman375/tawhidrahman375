@@ -1,16 +1,14 @@
-## Hi there 👋
+# Tawhid Rahman
 
-<!--
-**tawhidrahman375/tawhidrahman375** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building products solo in London.
 
-Here are some ideas to get you started:
+- **Countrees** — subscription geography game platform. 6 game modes, TikTok content machine, programmatic SEO pipeline, all automated. Live at countrees.org
+- **Nocturnal** — lucid dreaming companion app. AI-guided dream journaling and sleep tracking
+- **ployed-atlas** — 12-agent autonomous growth OS for solo SaaS founders. Finds leads, sends cold email, publishes content, tracks MRR on cron
+- **yt-insight-pipeline** — YouTube transcript → Claude analysis → Supabase. Built to run competitor research at scale
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Stack I work in: TypeScript, Python, Supabase, Vercel, Stripe, Claude API, GitHub Actions
+
+Open to the right opportunity — especially forward-deployed or applied AI roles.
+
+[countrees.org](https://countrees.org) · tawhidrahman375@gmail.com
